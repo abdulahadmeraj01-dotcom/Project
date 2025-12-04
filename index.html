@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Abdul Ahad Meraj - Futuristic Portfolio | Software Developer & Creative Technologist">
+    <title>Abdul Ahad Meraj | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- EmailJS for contact form -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Animated Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AAM</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-card floating">
+                <div class="profile-glow"></div>
+                <div class="profile-avatar">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-inner">AA</div>
+                </div>
+                <h1 class="profile-name glow-text">Abdul Ahad Meraj</h1>
+                <p class="profile-tagline" id="typing-text"></p>
+                <div class="profile-divider"></div>
+                <p class="profile-description">
+                    Crafting digital experiences that push the boundaries of innovation
+                </p>
+                <div class="profile-actions">
+                    <a href="#" id="download-resume" class="resume-button">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        <span>Download Resume</span>
+                    </a>
+                </div>
+                <a href="#contact" class="cta-button">
+                    <span>Get In Touch</span>
+                    <div class="button-glow"></div>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title glow-text" data-parallax="0.3">Featured Projects</h2>
+            <p class="section-subtitle" data-parallax="0.4">Innovative solutions built with cutting-edge technology</p>
+
+            <!-- Project Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="blockchain">Blockchain</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <div class="project-card card-3d" data-category="ai web">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="project-icon">🚀</div>
+                        <h3 class="project-title">Quantum Dashboard</h3>
+                        <p class="project-description">
+                            Real-time analytics platform with AI-powered insights and predictive modeling
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">TensorFlow</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card card-3d" data-category="ai web">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="project-icon">🌐</div>
+                        <h3 class="project-title">Neural Network Visualizer</h3>
+                        <p class="project-description">
+                            Interactive 3D visualization tool for deep learning architectures
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Three.js</span>
+                            <span class="tech-tag">WebGL</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card card-3d" data-category="blockchain web">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="project-icon">⚡</div>
+                        <h3 class="project-title">Blockchain Explorer</h3>
+                        <p class="project-description">
+                            Decentralized application for tracking and analyzing blockchain transactions
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Web3</span>
+                            <span class="tech-tag">Solidity</span>
+                            <span class="tech-tag">Next.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card card-3d" data-category="ai web">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="project-icon">🎨</div>
+                        <h3 class="project-title">AI Art Generator</h3>
+                        <p class="project-description">
+                            Generative AI platform for creating unique digital artwork
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Stable Diffusion</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Vue.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card card-3d" data-category="web mobile">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="project-icon">🔐</div>
+                        <h3 class="project-title">Secure Cloud Storage</h3>
+                        <p class="project-description">
+                            End-to-end encrypted file storage with zero-knowledge architecture
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Cryptography</span>
+                            <span class="tech-tag">React Native</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card card-3d" data-category="ai mobile">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="project-icon">🤖</div>
+                        <h3 class="project-title">Smart Automation Suite</h3>
+                        <p class="project-description">
+                            IoT-powered home automation with voice control and ML predictions
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">Flutter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title glow-text" data-parallax="0.3">Technical Arsenal</h2>
+            <p class="section-subtitle" data-parallax="0.4">Technologies I work with</p>
+
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-glow"></div>
+                        <h3 class="skill-category-title">Frontend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">React</div>
+                            <div class="skill-item">Vue.js</div>
+                            <div class="skill-item">Next.js</div>
+                            <div class="skill-item">TypeScript</div>
+                            <div class="skill-item">Three.js</div>
+                            <div class="skill-item">Tailwind CSS</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-glow"></div>
+                        <h3 class="skill-category-title">Backend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">Node.js</div>
+                            <div class="skill-item">Python</div>
+                            <div class="skill-item">FastAPI</div>
+                            <div class="skill-item">GraphQL</div>
+                            <div class="skill-item">PostgreSQL</div>
+                            <div class="skill-item">MongoDB</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-glow"></div>
+                        <h3 class="skill-category-title">AI & ML</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">TensorFlow</div>
+                            <div class="skill-item">PyTorch</div>
+                            <div class="skill-item">Scikit-learn</div>
+                            <div class="skill-item">OpenAI API</div>
+                            <div class="skill-item">Computer Vision</div>
+                            <div class="skill-item">NLP</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-card">
+                        <div class="skill-glow"></div>
+                        <h3 class="skill-category-title">DevOps & Cloud</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">AWS</div>
+                            <div class="skill-item">Docker</div>
+                            <div class="skill-item">Kubernetes</div>
+                            <div class="skill-item">CI/CD</div>
+                            <div class="skill-item">Terraform</div>
+                            <div class="skill-item">GitHub Actions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title glow-text" data-parallax="0.3">Let's Connect</h2>
+            <p class="section-subtitle" data-parallax="0.4">Ready to build something amazing together?</p>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-glow"></div>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder=" "
+                                rows="5" required></textarea>
+                            <label for="message" class="form-label">Your Message</label>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <span>Send Message</span>
+                            <div class="button-glow"></div>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/abdulahad" class="social-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/abdulahad" class="social-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://twitter.com/abdulahad" class="social-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                        </svg>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="#" class="social-link" id="copy-email">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z" />
+                        </svg>
+                        <span>Copy Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Abdul Ahad Meraj. Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
